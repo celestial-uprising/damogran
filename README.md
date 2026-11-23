@@ -1,5 +1,9 @@
 # Celestial Uprising's Bleeding-Edge Experimental Track &nbsp; [![bluebuild build badge](https://github.com/celestial-uprising/damogran/actions/workflows/build.yml/badge.svg)](https://github.com/celestial-uprising/damogran/actions/workflows/build.yml)
 
+# REPO TRANSITIONING AWAY FROM BLUEBUILD TO PURE CFILE WORKFLOW
+# NEW IMAGES WILL BE PUSHED VERY SOON
+# IMAGE UPDATES WILL BE REGULAR AND RELIABLE
+
 ## *Fedora-Bootc Rawhide* + *AOCC v6* + *Lesbidoodle Rabbit Coven Magic* = *Damogran*
 
 ## *Interogatives*
